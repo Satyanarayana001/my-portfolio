@@ -1,9 +1,10 @@
+
 import { defineConfig } from 'vite'
 import path from 'path'
 
 export default defineConfig({
   root: './',
-  base: './',
+  base: '/my-portfolio/', // Replace with your exact GitHub repository name
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
